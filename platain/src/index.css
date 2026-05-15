@@ -1,0 +1,69 @@
+:root {
+  --text: #5b6472;
+  --text-muted: #788292;
+  --text-h: #151922;
+  --bg: #f7f8fb;
+  --surface: #ffffff;
+  --border: #dfe4ec;
+  --accent: #1d7f5f;
+  --accent-strong: #16684e;
+  --accent-ring: rgba(29, 127, 95, 0.25);
+  --button-soft: #f0f4f2;
+  --button-soft-hover: #e3ebe7;
+  --success-bg: #e7f7ee;
+  --success-text: #17633d;
+  --warning-bg: #fff3d8;
+  --warning-text: #7a4d00;
+  --danger-bg: #fff1f1;
+  --danger-bg-hover: #ffe1e1;
+  --danger-border: #f4b8b8;
+  --danger-text: #a33131;
+  --sans: system-ui, 'Segoe UI', Roboto, sans-serif;
+
+  font: 16px/1.5 var(--sans);
+  color: var(--text);
+  background: var(--bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100svh;
+  margin: 0;
+}
+
+#root {
+  min-height: 100svh;
+}
+
+h1,
+h2 {
+  color: var(--text-h);
+  font-weight: 800;
+  line-height: 1.1;
+}
+
+h1 {
+  font-size: 44px;
+}
+
+h2 {
+  font-size: 24px;
+}
+
+p {
+  margin: 0;
+}
+
+@media (max-width: 580px) {
+  h1 {
+    font-size: 34px;
+  }
+}
